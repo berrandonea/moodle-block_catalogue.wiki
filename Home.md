@@ -15,8 +15,11 @@ This plug-in was initially developped for :
 ![Logo of Université de Cergy-Pontoise](https://upload.wikimedia.org/wikipedia/fr/thumb/b/b1/Universit%C3%A9_de_Cergy-Pontoise_%28logo%29.svg/langfr-200px-Universit%C3%A9_de_Cergy-Pontoise_%28logo%29.svg.png)
 
 Université de Cergy-Pontoise 
+
 33, boulevard du Port 
+
 95011 Cergy-Pontoise cedex FRANCE 
+
 https://www.u-cergy.fr
 
 ## Moodle versions 
