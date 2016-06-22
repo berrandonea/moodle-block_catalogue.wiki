@@ -7,13 +7,16 @@ A manager interface is included. There, managers can :
 * Edit the documentation links.
 * Hide or show items to the teachers.
 
-Authors : Brice Errandonea brice.errandonea@u-cergy.fr, Salma El-mrabah salma.el-mrabah@u-cergy.fr
+## Authors : Brice Errandonea brice.errandonea@u-cergy.fr, Salma El-mrabah salma.el-mrabah@u-cergy.fr
 
 This plug-in was initially developped for : Université de Cergy-Pontoise 33, boulevard du Port 95011 Cergy-Pontoise cedex FRANCE https://www.u-cergy.fr
 
-Developped on Moodle 2.9, using the theme theme_archaius, by Daniel Munera. Successfully tested on Moodle 2.6.4, 2.9, 2.9.4, 3.1+
 
-Structure
+## Moodle versions 
+Developped on Moodle 2.9, using the theme theme_archaius, by Daniel Munera. 
+Successfully tested on Moodle 2.6.4, 2.9, 2.9.4, 3.1+
+
+## Structure : The catalogue contains several lists. Each list is divided in categories. Each category contains items.
 
 7 lists of items are available :
 * Activities : divided in 3 categories (Exercises, Collaboration, Other)
