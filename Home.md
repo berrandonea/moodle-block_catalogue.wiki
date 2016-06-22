@@ -12,6 +12,7 @@ Brice Errandonea brice.errandonea@u-cergy.fr, Salma El-mrabah salma.el-mrabah@u-
 
 This plug-in was initially developped for : Université de Cergy-Pontoise 33, boulevard du Port 95011 Cergy-Pontoise cedex FRANCE https://www.u-cergy.fr
 
+![Logo of Université de Cergy-Pontoise](https://upload.wikimedia.org/wikipedia/fr/thumb/b/b1/Universit%C3%A9_de_Cergy-Pontoise_%28logo%29.svg/langfr-200px-Universit%C3%A9_de_Cergy-Pontoise_%28logo%29.svg.png)
 
 ## Moodle versions 
 Developped on Moodle 2.9, using the theme theme_archaius, by Daniel Munera. 
