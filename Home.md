@@ -18,6 +18,8 @@ A manager interface is included. There, managers can :
 * Edit the documentation links.
 * Hide or show items to the teachers. We don't recommend you hide too many tools. Better let the teachers choose which ones are their favorites. But if you want to hide a tool and test it before showing it to the teachers, that's possible.
 
+![Manager interface](https://sefiap.u-cergy.fr/pictures/Catalogue33-3.PNG)
+
 ## Tool lists
 9 lists of tools are available. The site administrator can choose which ones of these lists will be displayed in the block, and in which order.
 * Activities : divided in 3 categories (Exercises, Collaboration, Other)
