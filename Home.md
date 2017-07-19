@@ -10,8 +10,7 @@ Provides a visual and central place for a teacher to access everything he can us
 
 No need, for users, to learn a first method to add an activity, then a different one to add a block, then a third one to use enrolment methods, and so on, searching the four corners of the UI... With Catalogue, it's the same method for all of these tools and they all can be found at the same place.
 
-![The "grades" list]( ![Screenshot showing the block Catalogue](https://sefiap.u-cergy.fr/pictures/catalogue33-2.PNG))
-
+![The "grades" list](https://sefiap.u-cergy.fr/pictures/catalogue33-2.PNG)
 
 ## Manager interface
 A manager interface is included. There, managers can :
