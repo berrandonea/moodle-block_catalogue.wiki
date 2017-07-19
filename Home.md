@@ -33,26 +33,22 @@ The 9th list is now deprecated and will be replaced in a future version. Therefo
 * Noa Randriamalaka noa.randriamalaka@u-cergy.fr (SEFIAP director)
 
 ![Logo of Université de Cergy-Pontoise](https://upload.wikimedia.org/wikipedia/fr/thumb/b/b1/Universit%C3%A9_de_Cergy-Pontoise_%28logo%29.svg/langfr-200px-Universit%C3%A9_de_Cergy-Pontoise_%28logo%29.svg.png)
+
 SEFIAP
 Université de Cergy-Pontoise 
 33, boulevard du Port 
 95011 Cergy-Pontoise cedex FRANCE 
 https://sefiap.u-cergy.fr
 
-## Moodle versions 
-Developped on Moodle 2.9, using the theme theme_archaius, by Daniel Munera. 
-Successfully tested on Moodle 2.6.4, 2.9, 2.9.4, 3.1+
-
 ## Structure 
 The catalogue contains several lists. Each list is divided in categories. Each category contains items.
 
-7 lists of items are available :
-* Activities : divided in 3 categories (Exercises, Collaboration, Other)
-* Blocks : 3 categories (Monitor learners, Communicate with learners, Other)
-* Custom labels : Requires the plug-in "mod_customlabels", by Valery Fremaux. 3 categories (Pedagogical elements, Structural elements, Other elements).
-* Enrolments : 2 categories (Users and groups, Enrolment methods)
-* Grades : 3 categories (Grade settings, Grade reports, "Outcomes, competencies, badges")
-* Reports : 1 category
-* Resources : 1 category
-
-The site administrator can choose which ones of these lists will be displayed in the block, and in which order.
+What's new in version 2.0 ?
+* Course map : Navigate throughout your course. When you're inside an activity or resource, you can immediatly browse to the next (or previous) one by clicking an arrow, without a detour through the course main page.
+* When you add an activity, resource or custom label, you can choose the exact place where you want to put it. Not necessarily at the end of a section.
+* New list icons. One main color for each list.
+* Subcategories are now displayed in columns rather than in rows.
+* If editing mode is active, you can remove favorites directly from the block.
+* More responsive design.
+* Fixed a bug that prevented to find modules' description strings under some configurations.
+* Support for Moodle 3.3
