@@ -1,16 +1,20 @@
 # moodle-block_catalogue
 
-Plug-in for Moodle, the well-known Learning Management System. Supports Moodle 2.7 up to 3.3.1 (at least).
+## Plug-in for Moodle, the well-known Learning Management System. 
+Supports Moodle 2.7 up to 3.3.1 (at least).
 
+## Purpose
 Provides a visual and central place for a teacher to access everything he can use in his course (activities, reports, blocks, …) Frequently used items can be marked as favorites for quick access. Unless the teacher wants to delete or move an activity or block, he no longer needs to switch to editing mode. Students can also use the Catalogue to access the tools they're allowed to.
 
 No need, for users, to learn a first method to add an activity, then a different one to add a block, then a third one to use enrolment methods, and so on, searching the four corners of the UI... With Catalogue, it's the same method for all of these tools and they all can be found at the same place.
 
+## Manager interface
 A manager interface is included. There, managers can :
 * Edit the descriptions.
 * Edit the documentation links.
 * Hide or show items to the teachers. We don't recommend you hide too many tools. Better let the teachers choose which ones are their favorites. But if you want to hide a tool and test it before showing it to the teachers, that's possible.
 
+## Tool lists
 9 lists of tools are available. The site administrator can choose which ones of these lists will be displayed in the block, and in which order.
 * Activities : divided in 3 categories (Exercises, Collaboration, Other)
 * Blocks : 3 categories (Monitor learners, Communicate with learners, Other)
@@ -40,10 +44,7 @@ Université de Cergy-Pontoise
 95011 Cergy-Pontoise cedex FRANCE 
 https://sefiap.u-cergy.fr
 
-## Structure 
-The catalogue contains several lists. Each list is divided in categories. Each category contains items.
-
-What's new in version 2.0 ?
+## What's new in version 2.0 ?
 * Course map : Navigate throughout your course. When you're inside an activity or resource, you can immediatly browse to the next (or previous) one by clicking an arrow, without a detour through the course main page.
 * When you add an activity, resource or custom label, you can choose the exact place where you want to put it. Not necessarily at the end of a section.
 * New list icons. One main color for each list.
