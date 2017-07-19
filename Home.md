@@ -4,6 +4,7 @@
 Supports Moodle 2.7 up to 3.3.1 (at least).
 
 ## Purpose
+![Screenshot showing the block Catalogue](https://sefiap.u-cergy.fr/pictures/Catalogue33-1.PNG)
 Provides a visual and central place for a teacher to access everything he can use in his course (activities, reports, blocks, …) Frequently used items can be marked as favorites for quick access. Unless the teacher wants to delete or move an activity or block, he no longer needs to switch to editing mode. Students can also use the Catalogue to access the tools they're allowed to.
 
 No need, for users, to learn a first method to add an activity, then a different one to add a block, then a third one to use enrolment methods, and so on, searching the four corners of the UI... With Catalogue, it's the same method for all of these tools and they all can be found at the same place.
