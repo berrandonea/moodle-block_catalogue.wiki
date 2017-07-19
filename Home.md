@@ -53,6 +53,9 @@ https://sefiap.u-cergy.fr
 ## What's new in version 2.0 ?
 * Course map : Navigate throughout your course. When you're inside an activity or resource, you can immediatly browse to the next (or previous) one by clicking an arrow, without a detour through the course main page.
 * When you add an activity, resource or custom label, you can choose the exact place where you want to put it. Not necessarily at the end of a section.
+
+![Adding a new Book](https://sefiap.u-cergy.fr/pictures/catalogue33-6.PNG)
+
 * New list icons. One main color for each list.
 * Subcategories are now displayed in columns rather than in rows.
 * If editing mode is active, you can remove favorites directly from the block.
